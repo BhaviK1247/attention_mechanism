@@ -1,4 +1,4 @@
-Attention Mechanisms in Deep Learning
+# Attention Mechanisms in Deep Learning
 
 This repository contains Jupyter notebooks demonstrating the implementation of attention mechanisms, including:
 
